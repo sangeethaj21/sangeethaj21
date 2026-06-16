@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hello, I'm Sangeetha
 
-<!--
-**sangeethaj21/sangeethaj21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📡 Electronics and Communication Engineering Student | 💻 Aspiring Full Stack Developer
 
-Here are some ideas to get you started:
+I am a passionate and curious B.E. ECE student at **Sathyabama Institute of Science and Technology**. I enjoy building web applications and solving real-world problems using Python, C#, HTML, CSS, JavaScript, and SQL Server. I am continuously learning new technologies and working towards becoming a skilled Full Stack Developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+* Python
+* C#
+* HTML5
+* CSS3
+* JavaScript
+* SQL Server
+* Git
+* GitHub
+
+## 🌟 What I'm up to
+
+* 🏗️ Building: AI Invoice Scanner and E-Commerce Website
+* 🌱 Learning: ASP.NET and Full Stack Development
+* 🚀 Exploring: GitHub and modern web technologies
+
+## 📌 Projects
+
+* AI Invoice Scanner
+* E-Commerce Website
+* Portfolio Website
+
+## 📫 Connect with me
+
+* GitHub: https://github.com/sangeethaj21
